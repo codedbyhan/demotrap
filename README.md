@@ -26,7 +26,7 @@ because “disabled” is one click away from “live”.
 ## Install
 
 ```bash
-git clone https://github.com/hanso21/demotrap.git
+git clone https://github.com/codedbyhan/demotrap.git
 cd demotrap
 pip install .          # or just run it in place, see below
 ```
