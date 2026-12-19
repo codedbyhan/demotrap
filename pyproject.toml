@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "demotrap"
+version = "0.1.0"
+description = "Find leftover demo/fake content (fake ratings, reviews, bundle deals) in Shopify themes before publishing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+keywords = ["shopify", "shopify-theme", "ecommerce", "linter", "dropshipping"]
+dependencies = []
+
+[project.scripts]
+demotrap = "demotrap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
